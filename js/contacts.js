@@ -1,14 +1,9 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const btn = document.getElementById('reveal-contacts');
-  if (!btn) return;
-
-  btn.addEventListener('click', () => {
-    // Собираем номер телефона по частям (в коде нет готовой строки)
+  setTimeout(() => {
     const p = ['+380', ' (95) ', '849', ' 37 ', '79'];
     const phoneText = p.join('');
-    const phoneHref = 'tel:' + p.join('').replace(/[^+\d]/g, '');
+    const phoneHref = 'tel:' + phoneText.replace(/[^+\d]/g, '');
 
-    // Декодируем email из Base64 (b3Nrcmlwbmlrb3ZAZ21haWwuY29t = oskripnikov@gmail.com)
     const emailText = atob('b3Nrcmlwbmlrb3ZAZ21haWwuY29t');
 
     const phoneLink = document.createElement('a');
@@ -19,7 +14,10 @@ document.addEventListener('DOMContentLoaded', () => {
     emailLink.href = 'mailto:' + emailText;
     emailLink.textContent = emailText;
 
-    document.getElementById('phone-slot').replaceChildren(phoneLink);
-    document.getElementById('email-slot').replaceChildren(emailLink);
-  });
+    const phoneSlot = document.getElementById('phone-slot');
+    const emailSlot = document.getElementById('email-slot');
+
+    if (phoneSlot) phoneSlot.replaceChildren(phoneLink);
+    if (emailSlot) emailSlot.replaceChildren(emailLink);
+  }, 800);
 });
