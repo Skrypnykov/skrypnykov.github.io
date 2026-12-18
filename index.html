@@ -19,18 +19,22 @@
     <div class="wrapper">
         <aside class="sidebar">
             <img class="my-photo" src="img/photo.jpg" alt="Photo Oleh Skrypnykov" />
+            
             <!-- contacts container -->
             <div class="contact-container">
                 <h3 class="contact-title">Контакти</h3>
                 <div class="contact-list">
-                    <div class="contact-item">
-                        <span class="contact-link-type">C:</span>+380 (95) 849 37 79
-                    </div>
-                    <div class="contact-item">
-                        <span class="contact-link-type">E:</span>oskripnikov@gmail.com
-                    </div>
-                </div>
+                  <div class="contact-item">
+                    <span class="contact-link-type">C:</span>
+                    <span id="phone-slot"><button type="button" id="reveal-contacts">Показати контакти</button></span>
+                  </div>
+                  <div class="contact-item">
+                    <span class="contact-link-type">E:</span>
+                    <span id="email-slot">***@gmail.com</span>
+                  </div>
+                </div>             
             </div>
+            
             <!-- tech skills container -->
             <div class="skills-wrapper">
                 <div class="tech-skills-container">
@@ -46,6 +50,7 @@
                         <li class="tech-skills-item">HTML5, CSS3, JavaScript</li>
                     </ul>
                 </div>
+                
                 <!-- soft skills container -->
                 <div class="soft-skills-container">
                     <h3 class="soft-skills-title">Soft Skills</h3>
@@ -348,6 +353,8 @@
         <!-- end main container-->
     </div>
     <!-- end wrappers-->
+
+    <script src="js/contacts.js" defer></script>
 </body>
 
 </html>
