@@ -47,18 +47,20 @@ body {
   font-size: 22px;
 }
 
-.contact-link {
+.contact-link,
+.contact-item a {
   font-size: 14px;
-  opacity: 0.5;
   color: #ffffff;
+  text-decoration: none;
+}
+
+.contact-item a:hover,
+.contact-item a:focus {
+  text-decoration: underline;
 }
 
 .contact-link-type {
   margin-right: 10px;
-}
-
-.contact-container .contact-item:nth-child(2) .contact-link {
-  text-decoration: none;
 }
 
 .contact-container,
